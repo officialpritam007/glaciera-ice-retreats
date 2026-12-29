@@ -1,6 +1,6 @@
 # Glaciera — Ice suites and snow retreats
 
-A complete, sell-ready luxury website for a ice suites and snow retreats business. Open `index.html` in any browser; no build step, no server and no dependencies. Every image is embedded in the file, so the page works offline and on any phone.
+A complete, sell-ready luxury website for an ice suites and snow retreats business. Open `index.html` in any browser; no build step, no server and no dependencies. Every image is embedded in the file, so the page works offline and on any phone.
 
 ## What is inside
 
@@ -23,4 +23,8 @@ A complete, sell-ready luxury website for a ice suites and snow retreats busines
 
 ## Notes
 
-Prices, statistics and client words are sample content for demonstration and should be replaced with the owner real details before launch.
+Prices, statistics and client words are sample content for demonstration and should be replaced with the owner's real details before launch.
+
+## Edition II
+
+A compare studio for viewing up to three pieces side by side with photographs, prices and add-to-bag, a saved-pieces drawer behind the wishlist hearts, a recently viewed rail that reopens quick view, and bag, wishlist and recently viewed persistence across reloads with a safe fallback for corrupt saved data. Quick-view photographs support swipe and tap-to-zoom, card photographs open quick view, the slash key focuses search, and toast announcements are exposed to assistive technology. Fully responsive, with embedded photographic imagery and no build step: open `index.html` in any modern browser.
